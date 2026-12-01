@@ -83,7 +83,7 @@ spec:
           - pr
           - --add-changelog
           - ../changelog.md
-          image: ghcr.io/jenkins-x/jx-updatebot:0.8.41
+          image: ghcr.io/jenkins-x/jx-updatebot:0.8.42
           name: promote-release
           resources: {}
         volumes:
